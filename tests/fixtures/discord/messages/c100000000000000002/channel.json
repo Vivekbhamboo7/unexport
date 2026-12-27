@@ -1,0 +1,9 @@
+{
+  "guild": {
+    "id": "100000000000000010",
+    "name": "Example Server"
+  },
+  "id": "100000000000000002",
+  "name": "general",
+  "type": 0
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "Attachments": "",
+    "Contents": "Hey! Did you get the files?",
+    "ID": 100000000000000101,
+    "Timestamp": "2024-03-12 14:22:01.123456+00:00"
+  },
+  {
+    "Attachments": "https://cdn.discordapp.com/attachments/100000000000000001/100000000000000102/notes.txt",
+    "Contents": "Sending them now\nsecond line here",
+    "ID": 100000000000000102,
+    "Timestamp": "2024-03-12 14:23:45.000000+00:00"
+  },
+  {
+    "Attachments": "",
+    "Contents": "",
+    "ID": 100000000000000103,
+    "Timestamp": "2024-03-13 09:05:00.000000+00:00"
+  }
+]
